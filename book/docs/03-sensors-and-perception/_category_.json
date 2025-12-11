@@ -1,0 +1,9 @@
+
+{
+  "label": "3. Sensors and Perception",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "How humanoids perceive and understand their environment."
+  }
+}

@@ -1,0 +1,20 @@
+
+# Key Components of a Humanoid Robot
+
+An overview of the essential parts that make up a humanoid robot.
+
+- **Actuators:** The "muscles" that drive movement (e.g., servo motors, hydraulic pistons).
+- **Sensors:** The "senses" that perceive the environment (e.g., cameras, IMUs, LiDAR).
+- **Power Source:** The "heart" providing energy (e.g., batteries).
+- **Chassis/Frame:** The "skeleton" providing structure.
+- **Onboard Computer:** The "brain" for processing and control.
+
+```mermaid
+graph TD
+    A[Onboard Computer] --> B{Control Signals};
+    B --> C[Actuators];
+    C --> D[Movement];
+    E[Sensors] --> A;
+    F[Power Source] --> A;
+    F --> C;
+```

@@ -1,0 +1,9 @@
+
+{
+  "label": "2. Humanoid Systems",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "The core systems and design principles of humanoid robots."
+  }
+}

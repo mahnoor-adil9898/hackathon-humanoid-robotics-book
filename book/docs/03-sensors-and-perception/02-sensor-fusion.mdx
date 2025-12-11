@@ -1,0 +1,15 @@
+
+# Sensor Fusion
+
+Sensor fusion is the process of combining data from multiple sensors to produce more accurate and reliable information than could be obtained from any single sensor.
+
+### Example: Kalman Filters
+
+A common algorithm for sensor fusion is the **Kalman Filter**. It can be used to fuse data from an **IMU (noisy but good for short-term dynamics)** and **motor encoders (accurate for position but can drift)** to get a more stable estimate of the robot's state (e.g., its tilt angle).
+
+```mermaid
+graph LR
+    IMU --> KalmanFilter;
+    Encoders --> KalmanFilter;
+    KalmanFilter --> FusedStateEstimate;
+```
